@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>LedgerPlan · Meridian Commerce Group (MCG)</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='21' font-family='system-ui,sans-serif' font-size='14' font-weight='700' text-anchor='middle' fill='%23ffffff'%3ELP%3C/text%3E%3C/svg%3E"
+    />
+    <script>
+      (function bootTheme() {
+        try {
+          var saved = localStorage.getItem('ledgerplan_mcg_v1_theme');
+          var theme = saved === 'dark' || saved === 'light'
+            ? saved
+            : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+          var lang = localStorage.getItem('ledgerplan_mcg_v1_lang');
+          if (lang === 'en' || lang === 'zh-CN') {
+            document.documentElement.setAttribute('lang', lang);
+          }
+        } catch (_e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-BR7N43MT.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-mK-rTyP0.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
